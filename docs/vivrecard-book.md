@@ -72,7 +72,7 @@ El cambio más importante llegó cuando descubrí un proyecto de reloj de arena 
 
 Al dividirla, ya no necesitaba una base externa para sostenerla y podía convertirla en un objeto independiente. Así nació la idea de separar la VivreCard en dos piezas que, al unirse, formarían un solo recuerdo:
 
- - PCB A.
+ - VivreTrace (PCB A).
  - VivreCore (PCB B).
 
 ---
