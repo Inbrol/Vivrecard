@@ -85,7 +85,7 @@ Ahí fue cuando descubrí las baterías LiPo, los módulos de carga, como el TP4
 
 La VivreCore, como decidí llamar a esa PCB, se convirtió en el corazón del proyecto. Su función principal sería controlar la alimentación y generar los efectos electrónicos que dan vida a la tarjeta y, poco a poco, se fue transformando en algo que me representaba, al diseñarla y agregarle cosas que todos saben que me gustan o me representan.
 
-Mientras que la PCB A representaría principalmente la parte visual y personalizada para la persona que recibe la VivreCard, la VivreCore representaría mi propia identidad dentro del proyecto.
+Mientras que la VivreTrace representaría principalmente la parte visual y personalizada para la persona pensada, la VivreCore representaría mi propia identidad dentro del proyecto.
 
 ---
 
