@@ -89,9 +89,29 @@ Mientras que la VivreTrace representaría principalmente la parte visual y perso
 
 ---
 
+## Nacimiento de VivreTrace
+
+Cuando comencé a pensar en la distribución de las dos PCBs, tenía muy presente el proyecto del reloj de arena electrónico que había visto. Me llamó mucho la atención que la placa frontal contuviera todos los LEDs y fuera prácticamente la parte visual del dispositivo. Quería hacer algo parecido con la VivreCard: tener una placa dedicada a mostrar la inicial y las figuras formadas por los LEDs.
+
+Al principio pensaba que, al tener dos PCBs, dispondría de mucho más espacio para agregar diferentes figuras y experimentar con su distribución. En los primeros diseños que había hecho, la parte superior contenía todos los LEDs, tanto los que formaban la inicial como los que componían la figura que la rodeaba, mientras que en la parte inferior se encontraba el circuito integrado y los demás componentes necesarios para controlar todo. El problema era que terminaba siendo una distribución bastante apretada.
+
+Con la separación de las placas podía distribuir mejor todos esos elementos. Sin embargo, conforme fui avanzando en el proyecto, la idea comenzó a cambiar. Después de decidir que el circuito encargado de controlar la inicial estaría en VivreCore, comprendí que los elementos que realmente necesitaban personalizarse para cada persona eran los LEDs y el circuito que controlaría la figura que los rodearía. Como VivreCore sería igual para todas las personas, decidí dejar esos elementos en la primera PCB.
+
+Así fue como comenzó a tomar forma VivreTrace. Su propósito principal sería contener la parte visual personalizada de cada VivreCard, permitiéndome cambiar la inicial, los colores y la distribución de los LEDs dependiendo de la persona que la recibiría.
+
+Sin embargo, el proyecto todavía tendría otro cambio importante. Hasta ese momento había imaginado una VivreCard que funcionaría principalmente mediante sus circuitos y efectos de iluminación, pero después descubrí que podía diseñar páginas web y utilizar un ESP32 para alojarlas. Esto despertó nuevas ideas y me hizo pensar en agregar una experiencia digital propia a cada VivreCard.
+
+Poco a poco comencé a incorporar nuevas funciones a la idea original. Decidí agregar un ESP32-C3 Mini, que permitiría generar una red Wi-Fi para acceder a una página web personalizada, y también un zumbador con el que podría reproducir diferentes melodías.
+
+Con estos cambios, VivreTrace fue adquiriendo una función más amplia de la que había imaginado inicialmente. Ya no sería únicamente la placa encargada de mostrar la inicial y los LEDs personalizados, sino que también contendría los elementos necesarios para incorporar funciones sonoras y una experiencia digital propia.
+
+De esta manera, VivreCore y VivreTrace terminaron teniendo funciones diferentes, pero complementarias. Mientras VivreCore se encargaría de la alimentación y del control de la iluminación de la inicial, VivreTrace reuniría la parte visual personalizada y las nuevas funciones que permitirían mostrar todo lo que la VivreCard podía ofrecer.
+
+---
+
 ## Diseño y construcción
 
-Durante todo el desarrollo, cada parte de la VivreCore fue planeada y documentada en una libreta. No solo se diseñó el circuito, sino también la distribución física, las dimensiones, la posición de los componentes y la estética general.
+Durante todo el desarrollo, cada parte de la VivreCore y VivreTrace fue planeada y documentada en una libreta. No solo se diseñó el circuito, sino también la distribución física, las dimensiones, la posición de los componentes y la estética general.
 
 Me gusta pensar que si en un futuro miro dicho diseño, podré decir que no solo puse los componentes o la serigrafía donde mejor se miraba, como antes lo hacía, sino que cada componente, cada pad o cada línea fue planeada en dicha posición y tamaño desde antes de que abriera un programa. Me hace sentir que tengo dominio completo de mi proyecto y que lo conozco perfectamente.
 
@@ -151,7 +171,7 @@ Es un regalo único para un vínculo único.
 
 VivreCore es una de las dos partes de la VivreCard. El nombre surge de la idea de un núcleo o centro: una parte que concentra aquello que mantiene unido y funcionando al conjunto.
 
-Dentro de la VivreCard, VivreCore es la parte encargada de la alimentación, su regulación y la carga de la batería. También contiene el circuito base que genera el efecto de respiración de los LEDs que formarán la inicial de la persona en la PCB A.
+Dentro de la VivreCard, VivreCore es la parte encargada de la alimentación, su regulación y la carga de la batería. También contiene el circuito base que genera el efecto de respiración de los LEDs que formarán la inicial de la persona en la VivreTrace.
 
 Desde el punto de vista técnico, es una parte fundamental del funcionamiento de la VivreCard. Sin una fuente de alimentación, un circuito no puede funcionar. Sin embargo, su importancia dentro del proyecto no se limita a lo técnico.
 
@@ -171,29 +191,47 @@ También representa mi interés por aprender y mi pasión por descubrir y constr
 
 ---
 
-## ¿Qué representa la PCB A?
+## ¿Qué representa VivreTrace?
 
-En proceso...
+VivreTrace es la parte de la VivreCard que representa a la persona que la recibe.
 
-Todavía no he terminado de definir completamente qué quiero que sea la PCB A. Antes tenía una idea más concreta, pero ahora quiero desarrollarla mejor y hacerla más personal y pulida.
+Su nombre proviene de la idea de una huella, un rastro o algo que una persona deja al pasar y con lo que puede ser identificada. Para mí, esto representa lo que quiero conseguir con cada VivreTrace: que cada una deje una huella única para la persona a quien está destinada.
 
-Por ahora, sé que esta parte representa a la persona que recibe la VivreCard.
+A diferencia de VivreCore, que mantiene una misma identidad en todas las versiones, VivreTrace está pensada para ser diferente en cada VivreCard. Su propósito es representar a alguien en particular, de manera que cada placa tenga características que la relacionen con la persona para quien fue creada.
 
-Esto se refleja incluso físicamente: la PCB tendrá la inicial de esa persona y su forma no será exactamente igual a la de ninguna otra. Cada una tendrá un acabado diferente y los colores de los LEDs serán escogidos pensando en esa persona, sin que necesariamente lo sepa de antemano.
+Esta personalización puede reflejarse en su forma, la distribución de sus LEDs, la inicial, la música y la página web. No quiero que simplemente cambien algunos colores o se modifique la apariencia de una placa. Quiero que cada VivreTrace tenga elementos pensados específicamente para quien la recibirá.
 
-También cambiará el arreglo de LEDs que rodea la inicial. Estos elementos serán elegidos de forma discreta y estarán relacionados con la persona que recibirá esa VivreCard.
+Aunque no sea la única persona en recibir una VivreCard, sí será la única en recibir esa VivreCard. Nadie más tendrá una exactamente igual, porque cada una estará hecha pensando en alguien en particular. Esa es la exclusividad que quiero expresar mediante VivreTrace y, en general, mediante todo el proyecto.
 
-Todavía queda mucho por definir, pero la idea fundamental permanece: VivreCore me representa a mí y la PCB A representa a la persona que recibe la VivreCard.
+Esto también tiene relación con algo que he hecho durante mucho tiempo: regalar origamis. Casi siempre termino haciendo el mismo diseño para todas las personas a quienes les regalo uno. Para mí, eso no le quita su valor ni su peso emocional, pero no me gustaría que todos los regalos que entrego fueran iguales. Siento que sería como mezclar muchos sabores; cada persona podría experimentar algo diferente, que no necesariamente sería lo que quiero expresar al saber que todos recibieron exactamente lo mismo.
+
+Con VivreTrace quiero evitar eso. No se trata solamente de entregar un objeto diferente, sino de que cada detalle tenga una relación con la persona que lo recibe.
+
+Para conseguirlo, VivreTrace tendrá tres partes que representarán algunas de mis formas favoritas de expresar lo que siento mediante los sentidos.
+
+La primera será el circuito de iluminación, donde se encontrará la inicial de la persona, acompañada por un arreglo único de LEDs. Mediante sus colores y efectos de iluminación podrá ver aquello que quiero expresar.
+
+La segunda será un circuito que incorporará un ESP32-C3 Mini y un zumbador. Con él podrá escuchar una melodía de cumpleaños, una melodía personalizada para esa persona y un mensaje.
+
+La tercera será la página web, que le permitirá leer, ver y sentir aquello que quiero expresar. En ella podrá encontrar diferentes contenidos, como una carta y una sección de fotografías, además de otras experiencias que todavía tengo pendientes por definir.
+
+Estas tres experiencias son parte de lo que quiero conseguir cuando alguien pruebe una VivreCard por primera vez: que pueda ver, escuchar y descubrir lo que preparé pensando en esa persona.
+
+Aunque no todo tiene que tener necesariamente un significado detrás, me gustaría que estos elementos representaran esas formas de expresión y que, en conjunto, permitieran transmitir algo más que el funcionamiento de un circuito.
+
+Mientras VivreCore representa mi identidad, VivreTrace representa la de la otra persona. Es la parte en la que dejo de hablar de mí para crear algo pensando específicamente en alguien más.
+
+Por eso considero que VivreTrace es una parte fundamental de la VivreCard. No solo permite que cada una tenga una identidad propia, sino que hace posible que cada persona reciba algo que fue pensado exclusivamente para ella: una huella que no podrá encontrar en ninguna otra VivreCard.
 
 ---
 
 ## ¿Por qué está dividida en dos partes?
 
-Si lo vemos desde un punto de vista más filosófico, la división tiene un significado muy claro: VivreCore me representa a mí y la PCB A representa a la otra persona.
+Si lo vemos desde un punto de vista más filosófico, la división tiene un significado muy claro: VivreCore me representa a mí y VivreTrace representa a la otra persona.
 
 Sin embargo, no quiero que el mensaje sea que una de las dos partes es más importante que la otra.
 
-Técnicamente, VivreCore es necesaria para que la PCB A pueda funcionar, pero también es cierto que VivreCore, por sí sola, no puede mostrar todo su potencial. En ella solo existe una pequeña parte de aquello que finalmente será la VivreCard. La PCB A necesita a VivreCore para recibir alimentación y utilizar sus señales, pero VivreCore también necesita a la PCB A para convertirse en aquello para lo que fue diseñada.
+Técnicamente, VivreCore es necesaria para que VivreTrace pueda funcionar, pero también es cierto que VivreCore, por sí sola, no puede mostrar todo su potencial. En ella solo existe una pequeña parte de aquello que finalmente será la VivreCard. La VivreTrace necesita a VivreCore para recibir alimentación y utilizar sus señales, pero VivreCore también necesita a la VivreTrace para convertirse en aquello para lo que fue diseñada.
 
 Ambas se necesitan.
 
